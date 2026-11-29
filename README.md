@@ -1,2 +1,2 @@
 # Repolix-Ai
-AI assistant for GitHub Repo
+Repolix AI: an AI assistant for your GitHub projects
